@@ -1,0 +1,285 @@
+
+
+/* =================================
+   OUR LITTLE WORLD - THEME
+   BLUE • WHITE • NAVY
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #eef3f9;
+    color: #24364b;
+    text-align: center;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: #ffffff;
+    padding: 45px 20px;
+    border-bottom: 1px solid #d9e3ef;
+}
+
+header h1 {
+    color: #233e5d;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #627b98;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #263f5c;
+    padding: 15px 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #dce8f5;
+    color: #263f5c;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+/* CARDS */
+
+.card {
+    background: #ffffff;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 35px 25px;
+    border: 1px solid #dce5ef;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(38, 63, 92, 0.07);
+}
+
+.card h2 {
+    color: #294765;
+    font-size: 21px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #52677f;
+    margin: 12px 0;
+}
+
+.card h3 {
+    color: #294765;
+    margin: 15px 0;
+}
+
+/* EMOJI */
+
+.emoji {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+/* INPUTS */
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid #cbd9e8;
+    border-radius: 10px;
+    background: #f8fafd;
+    color: #24364b;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #6486ad;
+    box-shadow: 0 0 0 3px #e3edf8;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* BUTTONS */
+
+button {
+    background: #365574;
+    color: #ffffff;
+    border: none;
+    padding: 12px 22px;
+    margin: 7px 4px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6e8dab;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #aab9c9;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* RESULTS */
+
+.result {
+    color: #294765 !important;
+    font-weight: bold;
+    margin-top: 18px;
+    padding: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* BACK LINK */
+
+.back {
+    display: inline-block;
+    color: #365574;
+    text-decoration: none;
+    margin: 30px;
+    letter-spacing: 1px;
+}
+
+.back:hover {
+    color: #7895b4;
+}
+
+/* FOOTER */
+
+footer {
+    background: #263f5c;
+    color: #ffffff;
+    padding: 25px;
+    margin-top: 40px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* MUSIC BUTTON */
+
+#musicButton {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    z-index: 100;
+    box-shadow: 0 4px 15px #263f5c33;
+}
+
+/* FLOATING DECORATIONS */
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    z-index: 0;
+    animation: floatUp 10s linear forwards;
+}
+
+.floating-star {
+    position: fixed;
+    color: #8da9c8;
+    pointer-events: none;
+    animation: sparkle 2s ease-in-out infinite;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 0.8;
+    }
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 25px 16px;
+    }
+
+    .card h2 {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 10px;
+        padding: 7px 9px;
+    }
+
+    button {
+        padding: 11px 15px;
+    }
+}
+

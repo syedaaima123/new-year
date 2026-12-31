@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friendship Games</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>OUR LITTLE GAME ROOM</h1>
+    <p>Little games, endless memories.</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="letter.html">LETTER</a>
+    <a href="questions.html">QUESTIONS</a>
+    <a href="games.html">GAMES</a>
+    <a href="gifts.html">GIFTS</a>
+    <a href="wishes.html">WISHES</a>
+</nav>
+
+<div class="container">
+
+    <!-- GAME 1 -->
+
+    <div class="card">
+        <h2>01. GUESS THE EMOJI</h2>
+        <div class="emoji">🌙 ⭐</div>
+
+        <p>WHAT DOES THIS EMOJI MEAN?</p>
+
+        <input id="emojiAnswer" placeholder="TYPE YOUR ANSWER">
+
+        <button onclick="checkEmoji()">CHECK ANSWER</button>
+
+        <p id="emojiResult" class="result"></p>
+    </div>
+
+
+    <!-- GAME 2 -->
+
+    <div class="card">
+        <h2>02. LOVE METER</h2>
+        <div class="emoji">💙</div>
+
+        <p>LET'S CHECK YOUR FRIENDSHIP SCORE.</p>
+
+        <button onclick="loveMeter()">CALCULATE SCORE</button>
+
+        <p id="loveResult" class="result"></p>
+    </div>
+
+
+    <!-- GAME 3 -->
+
+    <div class="card">
+        <h2>03. TRUTH OR DARE</h2>
+
+        <p>CHOOSE YOUR CHALLENGE.</p>
+
+        <button onclick="truthDare('truth')">TRUTH</button>
+
+        <button onclick="truthDare('dare')">DARE</button>
+
+        <p id="truthResult" class="result"></p>
+
+        <div id="truthAnswer" style="display:none;">
+
+            <h3>WRITE YOUR TRUTH ANSWER</h3>
+
+            <textarea
+                id="truthInput"
+                placeholder="WRITE YOUR ANSWER HERE..."
+            ></textarea>
+
+            <button onclick="saveTruthAnswer()">SUBMIT</button>
+
+            <button onclick="revealAnswer()">REVEAL ANSWER</button>
+
+            <p id="savedAnswer" class="result"></p>
+
+        </div>
+    </div>
+
+
+    <!-- GAME 4 -->
+
+    <div class="card">
+        <h2>04. LUCKY SURPRISE</h2>
+
+        <div class="emoji">✧ 🤍 ✧</div>
+
+        <p>YOUR LITTLE MESSAGE IS WAITING.</p>
+
+        <button onclick="luckySurprise()">OPEN SURPRISE</button>
+
+        <p id="luckyResult" class="result"></p>
+    </div>
+
+
+    <!-- GAME 5 -->
+
+    <div class="card">
+        <h2>05. THIS OR THAT</h2>
+
+        <p>CHOOSE YOUR FAVOURITE TASTE!</p>
+
+        <button onclick="chooseOption('SPICY 🌶️')">SPICY 🌶️</button>
+
+        <button onclick="chooseOption('SWEET 🍬')">SWEET 🍬</button>
+
+        <button onclick="chooseOption('SOUR 🍋')">SOUR 🍋</button>
+
+        <p>AND NOW SOME MORE CHOICES!</p>
+
+        <button onclick="chooseOption('CHOCOLATE 🍫')">CHOCOLATE</button>
+
+        <button onclick="chooseOption('ICE CREAM 🍦')">ICE CREAM</button>
+
+        <button onclick="chooseOption('COFFEE ☕')">COFFEE</button>
+
+        <button onclick="chooseOption('TEA 🍵')">TEA</button>
+
+        <p id="choiceResult" class="result"></p>
+    </div>
+
+    <a href="index.html" class="back">← BACK HOME</a>
+
+</div>
+
+<footer>
+    <p>PLAY TOGETHER, LAUGH TOGETHER. 🤍</p>
+</footer>
+
+<button id="musicButton">♫ MUSIC ON</button>
+
+</body>
+</html>

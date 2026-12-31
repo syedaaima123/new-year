@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Friendship Questions</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>OUR LITTLE QUESTIONS</h1>
+    <p>How well do we know our friendship?</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="letter.html">LETTER</a>
+    <a href="questions.html">QUESTIONS</a>
+    <a href="games.html">GAMES</a>
+    <a href="gifts.html">GIFTS</a>
+    <a href="wishes.html">WISHES</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <div class="emoji">✦ 🤍 ✦</div>
+
+        <h2>QUESTION FOR KHIZRA</h2>
+
+        <p id="questionText">
+            READY FOR A LITTLE FRIENDSHIP QUESTION?
+        </p>
+
+        <button onclick="newQuestion()">
+            NEXT QUESTION
+        </button>
+
+        <div id="questionAnswer" style="display:none;">
+
+            <textarea
+                id="questionInput"
+                placeholder="WRITE YOUR ANSWER HERE..."
+            ></textarea>
+
+            <button onclick="saveQuestion()">
+                SUBMIT ANSWER
+            </button>
+
+            <button onclick="revealQuestionAnswer()">
+                REVEAL ANSWER
+            </button>
+
+            <p id="questionReply" class="result"></p>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>A LITTLE REMINDER</h2>
+
+        <p>
+        OUR FRIENDSHIP IS MADE OF LITTLE MOMENTS,
+        BIG MEMORIES AND A LOT OF LOVE.
+        I HOPE WE NEVER STOP MAKING NEW MEMORIES.
+        </p>
+    </div>
+
+    <a href="index.html" class="back">← BACK HOME</a>
+
+</div>
+
+<footer>
+    <p>FOR KHIZRA, WITH LOVE FROM AIMA. 🤍</p>
+</footer>
+
+<button id="musicButton">♫ MUSIC ON</button>
+
+</body>
+</html>
